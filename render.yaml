@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: merchant-success-hub
+    runtime: node
+    plan: starter
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: HOST
+        value: 0.0.0.0
+      - key: ALLOW_ORIGIN
+        sync: false
+      - key: DATA_DIR
+        value: /var/data
+      - key: LEAD_USER_NAME
+        sync: false
+      - key: LEAD_USER_EMAIL
+        sync: false
+      - key: LEAD_USER_PASSWORD
+        sync: false
+      - key: STRATEGIST_USER_NAME
+        sync: false
+      - key: STRATEGIST_USER_EMAIL
+        sync: false
+      - key: STRATEGIST_USER_PASSWORD
+        sync: false
+    disk:
+      name: merchant-success-hub-data
+      mountPath: /var/data
+      sizeGB: 1

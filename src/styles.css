@@ -1,0 +1,930 @@
+:root {
+  --text: #1f1d18;
+  --muted: #6c6456;
+  --line: rgba(47, 40, 28, 0.1);
+  --olive: #65724f;
+  --olive-dark: #415034;
+  --amber: #b36a1b;
+  --rose: #9a4d42;
+  --shadow: 0 24px 60px rgba(47, 40, 28, 0.14);
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(179, 106, 27, 0.18), transparent 28%),
+    radial-gradient(circle at right 12%, rgba(111, 143, 139, 0.18), transparent 24%),
+    linear-gradient(135deg, #f6f0e3 0%, #f0e5d1 48%, #f8f4ec 100%);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.login-shell,
+.loading-screen,
+.app-shell {
+  min-height: 100vh;
+}
+
+.login-shell {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 24px;
+  align-items: center;
+  padding: 32px;
+}
+
+.loading-screen {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.loading-card,
+.glass-card,
+.stat-card,
+.merchant-card,
+.drawer-card,
+.task-card,
+.campaign-card,
+.ticket-card,
+.metric-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background: rgba(255, 251, 244, 0.82);
+  backdrop-filter: blur(18px);
+  box-shadow: var(--shadow);
+}
+
+.loading-card {
+  padding: 28px;
+  max-width: 540px;
+}
+
+.login-hero,
+.login-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-xl);
+  background: rgba(255, 251, 244, 0.82);
+  backdrop-filter: blur(18px);
+  box-shadow: var(--shadow);
+}
+
+.login-hero {
+  padding: 36px;
+}
+
+.login-card {
+  display: grid;
+  gap: 14px;
+  padding: 32px;
+  max-width: 460px;
+  justify-self: end;
+}
+
+.login-card h2 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.login-copy {
+  max-width: 54ch;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.login-hints {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+.hint-card,
+.user-panel {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: rgba(255, 250, 242, 0.74);
+}
+
+.hint-card {
+  min-width: 170px;
+  padding: 14px 16px;
+}
+
+.hint-card strong,
+.hint-card span {
+  display: block;
+}
+
+.chip-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.permission-chip {
+  padding: 8px 10px;
+  border-radius: 999px;
+  background: rgba(101, 114, 79, 0.1);
+  color: var(--olive-dark);
+  font-size: 0.78rem;
+}
+
+.login-field {
+  display: grid;
+  gap: 6px;
+  color: var(--muted);
+}
+
+.login-button {
+  width: 100%;
+  justify-content: center;
+}
+
+.user-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  margin-bottom: 18px;
+}
+
+.user-panel strong {
+  display: block;
+}
+
+.small-button {
+  padding: 10px 14px;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+}
+
+.sidebar {
+  padding: 28px 22px;
+  border-right: 1px solid var(--line);
+  background: rgba(255, 248, 238, 0.58);
+  backdrop-filter: blur(18px);
+}
+
+.brand-block {
+  padding: 10px 8px 28px;
+}
+
+.eyebrow,
+.panel-label,
+.section-kicker,
+.list-tag {
+  margin: 0 0 8px;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.brand-block h1,
+.topbar h2,
+.merchant-main h3,
+.drawer-card h3,
+.section-header h3 {
+  margin: 0;
+  font-weight: 700;
+}
+
+.brand-block h1 {
+  font-size: 2.2rem;
+  line-height: 0.95;
+}
+
+.brand-copy,
+.merchant-summary,
+.campaign-copy,
+.ticket-body,
+.detail-note,
+.composer-note,
+.section-subtitle,
+.hero-copy p {
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.sidebar-nav,
+.team-pulse,
+.merchant-list,
+.task-list,
+.campaign-list,
+.ticket-list,
+.activity-feed,
+.view-section {
+  display: grid;
+  gap: 14px;
+}
+
+.nav-link,
+.ghost-button,
+.primary-button,
+.pill-button {
+  border: 0;
+  border-radius: 999px;
+  transition: transform 160ms ease, background 160ms ease, color 160ms ease;
+}
+
+.nav-link {
+  padding: 14px 16px;
+  text-align: left;
+  background: transparent;
+  color: var(--text);
+}
+
+.nav-link.active,
+.nav-link:hover {
+  background: rgba(101, 114, 79, 0.12);
+  transform: translateX(4px);
+}
+
+.sidebar-panel,
+.merchant-panel,
+.drawer-card,
+.support-panel,
+.campaign-panel,
+.playbook-board,
+.hero-card {
+  padding: 22px;
+}
+
+.team-pulse .pulse-item,
+.stat-card-head,
+.merchant-top,
+.ticket-top,
+.campaign-top,
+.drawer-top,
+.section-header,
+.topbar,
+.topbar-actions,
+.composer-row,
+.hero-actions,
+.merchant-filters,
+.ticket-actions,
+.campaign-actions,
+.support-summary,
+.merchant-chips,
+.campaign-metrics,
+.merchant-detail-grid,
+.task-meta,
+.report-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.team-pulse .pulse-item,
+.stat-card-head,
+.merchant-top,
+.ticket-top,
+.campaign-top,
+.drawer-top,
+.section-header,
+.topbar,
+.topbar-actions,
+.composer-row {
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.main-content {
+  padding: 28px;
+}
+
+.topbar {
+  align-items: flex-end;
+  margin-bottom: 24px;
+}
+
+.topbar h2 {
+  font-size: clamp(2rem, 5vw, 3.6rem);
+  line-height: 0.96;
+}
+
+.search-field {
+  display: grid;
+  gap: 6px;
+  min-width: 280px;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.search-field input,
+.composer textarea,
+.composer input,
+.composer select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: rgba(255, 250, 242, 0.85);
+  color: var(--text);
+}
+
+.ghost-button,
+.primary-button,
+.pill-button {
+  padding: 13px 18px;
+}
+
+.ghost-button {
+  background: rgba(255, 250, 242, 0.9);
+  color: var(--text);
+  border: 1px solid var(--line);
+}
+
+.primary-button {
+  background: var(--olive-dark);
+  color: #fff;
+}
+
+.pill-button {
+  background: rgba(101, 114, 79, 0.12);
+  color: var(--olive-dark);
+}
+
+.pill-button.active-filter {
+  background: var(--olive-dark);
+  color: #fff;
+}
+
+.ghost-button:hover,
+.primary-button:hover,
+.pill-button:hover {
+  transform: translateY(-1px);
+}
+
+.stats-row,
+.merchant-grid,
+.playbook-grid,
+.campaign-grid,
+.support-grid,
+.retention-grid,
+.metrics-row,
+.chart-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.stats-row {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.metrics-row {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.chart-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.analytics-table {
+  display: grid;
+  gap: 10px;
+}
+
+.analytics-row {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 0.7fr 0.8fr;
+  gap: 12px;
+  align-items: center;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
+}
+
+.analytics-row:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.analytics-head {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.merchant-grid,
+.campaign-grid,
+.support-grid,
+.retention-grid {
+  grid-template-columns: 1.15fr 0.85fr;
+}
+
+.playbook-grid,
+.hero-layout {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.hero-card {
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-card::after {
+  content: "";
+  position: absolute;
+  inset: auto -80px -80px auto;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(101, 114, 79, 0.18), transparent 70%);
+}
+
+.chart-card {
+  min-height: 290px;
+}
+
+.hero-copy h3 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 0.96;
+}
+
+.serif {
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+
+.health-panel {
+  padding: 22px;
+  background: rgba(255, 251, 244, 0.92);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--line);
+}
+
+.health-score {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.health-score strong {
+  font-size: 4rem;
+  line-height: 0.85;
+}
+
+.mini-bars,
+.performance-bars {
+  display: grid;
+  gap: 12px;
+}
+
+.bar-row {
+  display: grid;
+  grid-template-columns: 120px 1fr 52px;
+  gap: 10px;
+  align-items: center;
+}
+
+.bar-track {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(101, 114, 79, 0.12);
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--olive), var(--amber));
+}
+
+.stat-card,
+.metric-card,
+.merchant-card,
+.campaign-card,
+.ticket-card,
+.task-card {
+  padding: 18px;
+}
+
+button.merchant-card {
+  width: 100%;
+  text-align: left;
+  color: inherit;
+}
+
+.merchant-card.active {
+  outline: 2px solid rgba(101, 114, 79, 0.26);
+}
+
+.stat-value {
+  display: block;
+  margin: 14px 0 8px;
+  font-size: 2rem;
+}
+
+.merchant-chip,
+.ticket-pill,
+.task-pill,
+.campaign-pill,
+.detail-card {
+  padding: 10px 12px;
+  border-radius: 16px;
+  background: rgba(101, 114, 79, 0.08);
+}
+
+.merchant-detail-grid,
+.merchant-chips,
+.campaign-metrics,
+.support-summary,
+.task-meta,
+.ticket-actions,
+.campaign-actions,
+.merchant-filters {
+  flex-wrap: wrap;
+}
+
+.detail-card {
+  min-width: 140px;
+  flex: 1;
+}
+
+.detail-card strong {
+  display: block;
+  font-size: 1.2rem;
+  margin-top: 6px;
+}
+
+.insight-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.insight-card {
+  padding: 18px;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  background: rgba(255, 250, 242, 0.82);
+}
+
+.insight-card h3 {
+  margin: 0 0 8px;
+}
+
+.chart-layout,
+.chart-stack {
+  display: grid;
+  gap: 16px;
+}
+
+.chart-layout {
+  grid-template-columns: 150px 1fr;
+  align-items: center;
+}
+
+.donut-chart,
+.scatter-chart {
+  width: 100%;
+  height: auto;
+}
+
+.chart-center-value {
+  font-size: 1.5rem;
+  fill: var(--text);
+  font-weight: 700;
+}
+
+.chart-center-label,
+.chart-axis-label,
+.scatter-label {
+  font-size: 0.72rem;
+  fill: var(--muted);
+}
+
+.chart-legend,
+.legend-row {
+  display: grid;
+  gap: 10px;
+}
+
+.legend-row {
+  grid-template-columns: 12px 1fr auto;
+  align-items: center;
+}
+
+.legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+}
+
+.chart-row {
+  display: grid;
+  gap: 8px;
+}
+
+.chart-row-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.chart-track {
+  height: 12px;
+  background: rgba(47, 40, 28, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.chart-bar {
+  height: 100%;
+  border-radius: inherit;
+}
+
+.olive-bar {
+  background: linear-gradient(90deg, var(--olive), #97a96f);
+}
+
+.sky-bar {
+  background: linear-gradient(90deg, #6f8f8b, #9cb6b2);
+}
+
+.amber-bar {
+  background: linear-gradient(90deg, var(--amber), #d39a57);
+}
+
+.rose-bar {
+  background: linear-gradient(90deg, var(--rose), #c07b70);
+}
+
+.chart-axis {
+  stroke: rgba(47, 40, 28, 0.24);
+  stroke-width: 1.25;
+}
+
+.scatter-dot.positive {
+  fill: var(--olive-dark);
+}
+
+.scatter-dot.watch {
+  fill: var(--amber);
+}
+
+.scatter-dot.risk {
+  fill: var(--rose);
+}
+
+.activity-item {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+}
+
+.activity-item:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.activity-time,
+.muted,
+.pulse-item span,
+.metric-card span,
+.merchant-chip span,
+.ticket-top span,
+.task-card span,
+.stat-label,
+.stat-footnote {
+  color: var(--muted);
+}
+
+.task-column-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.retention-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.task-column {
+  padding: 18px;
+  border-radius: 22px;
+  background: rgba(255, 251, 244, 0.76);
+  border: 1px solid var(--line);
+}
+
+.retention-column {
+  padding: 18px;
+  border-radius: 22px;
+  background: rgba(255, 251, 244, 0.76);
+  border: 1px solid var(--line);
+}
+
+.retention-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.alert-list {
+  display: grid;
+  gap: 12px;
+}
+
+.alert-card {
+  padding: 16px;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: rgba(255, 250, 242, 0.82);
+}
+
+.alert-card.high {
+  border-color: rgba(154, 77, 66, 0.25);
+}
+
+.alert-card.medium {
+  border-color: rgba(179, 106, 27, 0.25);
+}
+
+.alert-card.neutral {
+  border-color: rgba(47, 40, 28, 0.12);
+}
+
+.alert-card strong {
+  display: block;
+}
+
+.delivery-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.channel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.channel-card {
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  background: rgba(255, 250, 242, 0.82);
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  background: rgba(31, 29, 24, 0.06);
+}
+
+.banner-error,
+.banner-info,
+.banner-neutral,
+.empty-state {
+  padding: 16px 18px;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: rgba(255, 250, 242, 0.7);
+}
+
+.banner-error,
+.error-text,
+.risk,
+.status-risk,
+.priority-high {
+  color: var(--rose);
+}
+
+.banner-info,
+.watch,
+.status-watch,
+.priority-medium {
+  color: var(--amber);
+}
+
+.banner-neutral {
+  color: var(--muted);
+}
+
+.positive,
+.status-positive,
+.priority-low {
+  color: var(--olive-dark);
+}
+
+@media (max-width: 1180px) {
+  .login-shell,
+  .app-shell,
+  .merchant-grid,
+  .campaign-grid,
+  .support-grid,
+  .retention-grid,
+  .playbook-grid,
+  .hero-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-row,
+  .metrics-row,
+  .chart-grid,
+  .insight-grid,
+  .channel-grid,
+  .task-column-grid,
+  .retention-columns {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .login-card {
+    justify-self: stretch;
+    max-width: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .main-content {
+    padding: 18px;
+  }
+
+  .topbar,
+  .topbar-actions,
+  .composer-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-field {
+    min-width: unset;
+  }
+
+  .stats-row,
+  .metrics-row,
+  .chart-grid,
+  .insight-grid,
+  .channel-grid,
+  .task-column-grid,
+  .retention-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .analytics-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .bar-row {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-layout {
+    grid-template-columns: 1fr;
+  }
+}

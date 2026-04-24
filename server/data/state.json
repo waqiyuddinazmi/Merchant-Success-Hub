@@ -1,0 +1,596 @@
+{
+  "merchants": [
+    {
+      "id": "m1",
+      "name": "Aurora Lane",
+      "segment": "Fashion",
+      "manager": "Aina",
+      "health": 92,
+      "mrr": 48200,
+      "growth": 18,
+      "status": "healthy",
+      "lastTouchpoint": "2 days ago",
+      "nextAction": "Pitch loyalty campaign expansion",
+      "issues": 1,
+      "notes": "High repeat purchase rate after concierge onboarding.",
+      "retention": {
+        "churnRisk": 18,
+        "renewalDate": "2026-08-15",
+        "playStatus": "saved",
+        "lastOffer": "VIP loyalty credits"
+      },
+      "metrics": {
+        "activation": 96,
+        "retention": 90,
+        "support": 88
+      },
+      "activity": [
+        {
+          "time": "Today",
+          "text": "Shared Q2 growth snapshot with Aurora Lane leadership."
+        },
+        {
+          "time": "Yesterday",
+          "text": "Resolved payout timing concern from finance lead."
+        },
+        {
+          "time": "Tue",
+          "text": "Merchant launched spring capsule campaign."
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "name": "Kitchen Theory",
+      "segment": "Home Goods",
+      "manager": "Marcus",
+      "health": 74,
+      "mrr": 29100,
+      "growth": 7,
+      "status": "watch",
+      "lastTouchpoint": "5 days ago",
+      "nextAction": "Re-engage dormant catalog migration",
+      "issues": 3,
+      "notes": "Needs hands-on support for product feed cleanup.",
+      "retention": {
+        "churnRisk": 15,
+        "renewalDate": "2026-04-30",
+        "playStatus": "atRisk",
+        "lastOffer": "Test"
+      },
+      "metrics": {
+        "activation": 72,
+        "retention": 76,
+        "support": 70
+      },
+      "activity": [
+        {
+          "time": "Today",
+          "text": "Drafted recovery plan for low SKU sync coverage."
+        },
+        {
+          "time": "Mon",
+          "text": "Merchant skipped scheduled optimization review."
+        },
+        {
+          "time": "Last week",
+          "text": "Submitted product feed audit summary."
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "name": "Northstar Bikes",
+      "segment": "Sports",
+      "manager": "Ibrahim",
+      "health": 58,
+      "mrr": 18600,
+      "growth": -4,
+      "status": "risk",
+      "lastTouchpoint": "Today",
+      "nextAction": "Executive rescue call and churn prevention offer",
+      "issues": 5,
+      "notes": "Late shipment complaints are pressuring NPS and renewals.",
+      "retention": {
+        "churnRisk": 84,
+        "renewalDate": "2026-05-28",
+        "playStatus": "atRisk",
+        "lastOffer": "Temporary SLA credit and rescue package"
+      },
+      "metrics": {
+        "activation": 64,
+        "retention": 51,
+        "support": 59
+      },
+      "activity": [
+        {
+          "time": "1 hr ago",
+          "text": "Escalated fulfilment SLA breach to ops leadership."
+        },
+        {
+          "time": "Today",
+          "text": "Merchant reported another spike in refund requests."
+        },
+        {
+          "time": "Yesterday",
+          "text": "Prepared rescue call talking points."
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "name": "Lumen Pet Co.",
+      "segment": "Pets",
+      "manager": "Aina",
+      "health": 88,
+      "mrr": 36400,
+      "growth": 12,
+      "status": "healthy",
+      "lastTouchpoint": "Yesterday",
+      "nextAction": "Launch subscription upsell experiment",
+      "issues": 0,
+      "notes": "Ready for cross-border expansion support.",
+      "retention": {
+        "churnRisk": 22,
+        "renewalDate": "2026-09-12",
+        "playStatus": "saved",
+        "lastOffer": "Subscription bundle expansion support"
+      },
+      "metrics": {
+        "activation": 89,
+        "retention": 86,
+        "support": 93
+      },
+      "activity": [
+        {
+          "time": "Today",
+          "text": "Confirmed expansion playbook for subscription bundles."
+        },
+        {
+          "time": "Wed",
+          "text": "Merchant approved campaign creative direction."
+        },
+        {
+          "time": "Tue",
+          "text": "Reviewed repeat buyer cohort lift."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1776947402382",
+      "title": "Validated follow-up",
+      "merchantId": "m1",
+      "owner": "Aina",
+      "stage": "today",
+      "priority": "low"
+    },
+    {
+      "id": "t1776947122733",
+      "title": "Audit smoke task",
+      "merchantId": "m1",
+      "owner": "Aina",
+      "stage": "today",
+      "priority": "low"
+    },
+    {
+      "id": "t1",
+      "title": "Save Northstar Bikes renewal",
+      "merchantId": "m3",
+      "owner": "Ibrahim",
+      "stage": "today",
+      "priority": "high"
+    },
+    {
+      "id": "t2",
+      "title": "Run Aurora Lane VIP expansion briefing",
+      "merchantId": "m1",
+      "owner": "Aina",
+      "stage": "today",
+      "priority": "medium"
+    },
+    {
+      "id": "t3",
+      "title": "Clean Kitchen Theory product taxonomy",
+      "merchantId": "m2",
+      "owner": "Marcus",
+      "stage": "today",
+      "priority": "high"
+    },
+    {
+      "id": "t4",
+      "title": "Prepare Lumen Pet cross-border checklist",
+      "merchantId": "m4",
+      "owner": "Aina",
+      "stage": "today",
+      "priority": "low"
+    },
+    {
+      "id": "t5",
+      "title": "Publish merchant health retro",
+      "merchantId": "m1",
+      "owner": "Ops",
+      "stage": "today",
+      "priority": "low"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "c1",
+      "title": "VIP Loyalty Sprint",
+      "merchantId": "m1",
+      "owner": "Aina",
+      "goal": "Increase repeat buyers by 12%",
+      "status": "Active",
+      "budget": 8500,
+      "reach": 6400,
+      "summary": "Tiered rewards program for Aurora Lane's highest-value buyers."
+    },
+    {
+      "id": "c2",
+      "title": "Catalog Recovery Journey",
+      "merchantId": "m2",
+      "owner": "Marcus",
+      "goal": "Recover 20% stalled SKUs",
+      "status": "Planning",
+      "budget": 4200,
+      "reach": 2300,
+      "summary": "Merchandising support sequence to restore underperforming products."
+    },
+    {
+      "id": "c3",
+      "title": "Winback Shipping Trust",
+      "merchantId": "m3",
+      "owner": "Ibrahim",
+      "goal": "Reduce refund rate by 8%",
+      "status": "Urgent",
+      "budget": 6100,
+      "reach": 1800,
+      "summary": "Transparent comms and offers for customers affected by shipment delays."
+    }
+  ],
+  "tickets": [
+    {
+      "id": "s1",
+      "merchantId": "m3",
+      "title": "Refund surge after delayed deliveries",
+      "priority": "high",
+      "assignee": "Support Pod B",
+      "status": "Open",
+      "detail": "Merchant needs proactive messaging and a returns exception policy.",
+      "created": "Today"
+    },
+    {
+      "id": "s2",
+      "merchantId": "m2",
+      "title": "Product feed mapping errors",
+      "priority": "medium",
+      "assignee": "Catalog Ops",
+      "status": "Open",
+      "detail": "SKU category inheritance is failing for 14 products after import.",
+      "created": "Yesterday"
+    },
+    {
+      "id": "s3",
+      "merchantId": "m1",
+      "title": "Need segmentation rules for VIP rollout",
+      "priority": "low",
+      "assignee": "Lifecycle Team",
+      "status": "Resolved",
+      "detail": "Rules draft approved and shared with CRM owner.",
+      "created": "Tue"
+    }
+  ],
+  "retentionPlays": [
+    {
+      "id": "r1776949772515",
+      "merchantId": "m2",
+      "title": "Test",
+      "owner": "Test",
+      "offer": "Test",
+      "summary": "Test",
+      "stage": "atRisk",
+      "impact": "high",
+      "churnRisk": 15,
+      "renewalDate": "2026-04-30"
+    },
+    {
+      "id": "r1776948452508",
+      "merchantId": "m2",
+      "title": "Retention smoke play",
+      "owner": "Marcus",
+      "offer": "Three-month success support",
+      "summary": "Smoke test for retention workflow",
+      "stage": "negotiating",
+      "impact": "medium",
+      "churnRisk": 55,
+      "renewalDate": "2026-07-01"
+    },
+    {
+      "id": "r1",
+      "merchantId": "m3",
+      "title": "Northstar renewal rescue",
+      "owner": "Ibrahim",
+      "offer": "Temporary SLA credit and rescue package",
+      "summary": "High-touch rescue motion to prevent churn before the next renewal conversation.",
+      "stage": "atRisk",
+      "impact": "high",
+      "churnRisk": 84,
+      "renewalDate": "2026-05-28"
+    },
+    {
+      "id": "r2",
+      "merchantId": "m2",
+      "title": "Kitchen Theory onboarding recovery",
+      "owner": "Marcus",
+      "offer": "Catalog migration concierge support",
+      "summary": "Retention support tied to feed cleanup, training, and a structured QBR before renewal.",
+      "stage": "negotiating",
+      "impact": "medium",
+      "churnRisk": 61,
+      "renewalDate": "2026-06-20"
+    },
+    {
+      "id": "r3",
+      "merchantId": "m1",
+      "title": "Aurora Lane loyalty lock-in",
+      "owner": "Aina",
+      "offer": "VIP loyalty credits",
+      "summary": "Use expansion incentives to strengthen renewal confidence and deepen repeat purchase value.",
+      "stage": "saved",
+      "impact": "medium",
+      "churnRisk": 18,
+      "renewalDate": "2026-08-15"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n1",
+      "merchantId": "m1",
+      "author": "Aina",
+      "body": "Merchant asked for projected ROI before approving phase two.",
+      "time": "Today"
+    },
+    {
+      "id": "n2",
+      "merchantId": "m3",
+      "author": "Ibrahim",
+      "body": "Need finance sign-off for rescue credit before Friday call.",
+      "time": "2 hrs ago"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "a1776949772516653",
+      "time": "Just now",
+      "actor": "Waqiyuddin Azmi",
+      "action": "retention_play_created",
+      "targetType": "retention",
+      "targetName": "Test",
+      "detail": "Retention play opened for Kitchen Theory with offer \"Test\"."
+    },
+    {
+      "id": "a1776949320100255",
+      "time": "Just now",
+      "actor": "Waqiyuddin Azmi",
+      "action": "notification_dispatched",
+      "targetType": "notification",
+      "targetName": "Northstar Bikes is in churn danger",
+      "detail": "Email delivery queued to ops@merchantsuccesshub.app."
+    },
+    {
+      "id": "a1776949320081516",
+      "time": "Just now",
+      "actor": "Waqiyuddin Azmi",
+      "action": "delivery_settings_updated",
+      "targetType": "delivery",
+      "targetName": "email",
+      "detail": "email delivery updated to ops@merchantsuccesshub.app."
+    },
+    {
+      "id": "a1776948452521487",
+      "time": "Just now",
+      "actor": "Waqiyuddin Azmi",
+      "action": "retention_stage_changed",
+      "targetType": "retention",
+      "targetName": "Retention smoke play",
+      "detail": "Retention play moved to negotiating for Kitchen Theory."
+    },
+    {
+      "id": "a1776948452508423",
+      "time": "Just now",
+      "actor": "Waqiyuddin Azmi",
+      "action": "retention_play_created",
+      "targetType": "retention",
+      "targetName": "Retention smoke play",
+      "detail": "Retention play opened for Kitchen Theory with offer \"Three-month success support\"."
+    },
+    {
+      "id": "a1776947969007696",
+      "time": "Just now",
+      "actor": "Waqiyuddin Azmi",
+      "action": "task_stage_changed",
+      "targetType": "task",
+      "targetName": "Clean Kitchen Theory product taxonomy",
+      "detail": "Task moved to today."
+    },
+    {
+      "id": "a1776947968051862",
+      "time": "Just now",
+      "actor": "Waqiyuddin Azmi",
+      "action": "task_stage_changed",
+      "targetType": "task",
+      "targetName": "Prepare Lumen Pet cross-border checklist",
+      "detail": "Task moved to today."
+    },
+    {
+      "id": "a1776947966420500",
+      "time": "Just now",
+      "actor": "Waqiyuddin Azmi",
+      "action": "task_stage_changed",
+      "targetType": "task",
+      "targetName": "Prepare Lumen Pet cross-border checklist",
+      "detail": "Task moved to done."
+    },
+    {
+      "id": "a1776947965123621",
+      "time": "Just now",
+      "actor": "Waqiyuddin Azmi",
+      "action": "task_stage_changed",
+      "targetType": "task",
+      "targetName": "Clean Kitchen Theory product taxonomy",
+      "detail": "Task moved to done."
+    },
+    {
+      "id": "a1776947962521158",
+      "time": "Just now",
+      "actor": "Waqiyuddin Azmi",
+      "action": "task_stage_changed",
+      "targetType": "task",
+      "targetName": "Publish merchant health retro",
+      "detail": "Task moved to today."
+    },
+    {
+      "id": "a1776947402382921",
+      "time": "Just now",
+      "actor": "Waqiyuddin Azmi",
+      "action": "task_created",
+      "targetType": "task",
+      "targetName": "Validated follow-up",
+      "detail": "New low priority task created for Aurora Lane."
+    },
+    {
+      "id": "a1776947122733790",
+      "time": "Just now",
+      "actor": "Waqiyuddin Azmi",
+      "action": "task_created",
+      "targetType": "task",
+      "targetName": "Audit smoke task",
+      "detail": "New low priority task created for Aurora Lane."
+    },
+    {
+      "id": "a1",
+      "time": "Today",
+      "actor": "System",
+      "action": "workspace_seeded",
+      "targetType": "workspace",
+      "targetName": "Merchant Success Hub",
+      "detail": "Demo workspace initialized with seed merchants, tasks, campaigns, and tickets."
+    },
+    {
+      "id": "a2",
+      "time": "Today",
+      "actor": "Waqiyuddin Azmi",
+      "action": "campaign_status_changed",
+      "targetType": "campaign",
+      "targetName": "VIP Loyalty Sprint",
+      "detail": "Campaign advanced to Active for Aurora Lane."
+    },
+    {
+      "id": "a3",
+      "time": "Today",
+      "actor": "Ibrahim",
+      "action": "ticket_logged",
+      "targetType": "ticket",
+      "targetName": "Refund surge after delayed deliveries",
+      "detail": "High-priority escalation created for Northstar Bikes."
+    },
+    {
+      "id": "a4",
+      "time": "Today",
+      "actor": "Waqiyuddin Azmi",
+      "action": "retention_play_created",
+      "targetType": "retention",
+      "targetName": "Northstar renewal rescue",
+      "detail": "Retention rescue plan created to protect the next renewal."
+    }
+  ],
+  "retentionAlerts": [
+    {
+      "id": "alert-risk-m3",
+      "merchantId": "m3",
+      "severity": "high",
+      "title": "Northstar Bikes is in churn danger",
+      "detail": "Churn risk is 84% and needs an active save motion.",
+      "dueInDays": 35
+    }
+  ],
+  "renewalReminders": [
+    {
+      "id": "renewal-m2",
+      "merchantId": "m2",
+      "title": "Kitchen Theory renewal is coming up",
+      "dueInDays": 7,
+      "renewalDate": "2026-04-30",
+      "owner": "Test",
+      "detail": "Renewal is within two weeks. Confirm offer, executive outreach, and renewal call."
+    },
+    {
+      "id": "renewal-m3",
+      "merchantId": "m3",
+      "title": "Northstar Bikes renewal is coming up",
+      "dueInDays": 35,
+      "renewalDate": "2026-05-28",
+      "owner": "Ibrahim",
+      "detail": "Renewal is within 45 days. Start reminder outreach and prepare a save or expansion motion."
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notification-renewal-m2",
+      "sourceType": "reminder",
+      "severity": "high",
+      "title": "Kitchen Theory renewal is coming up",
+      "detail": "Renewal is within two weeks. Confirm offer, executive outreach, and renewal call.",
+      "merchantId": "m2",
+      "dueInDays": 7,
+      "isRead": false
+    },
+    {
+      "id": "notification-alert-risk-m3",
+      "sourceType": "alert",
+      "severity": "high",
+      "title": "Northstar Bikes is in churn danger",
+      "detail": "Churn risk is 84% and needs an active save motion.",
+      "merchantId": "m3",
+      "dueInDays": 35,
+      "isRead": true
+    },
+    {
+      "id": "notification-renewal-m3",
+      "sourceType": "reminder",
+      "severity": "medium",
+      "title": "Northstar Bikes renewal is coming up",
+      "detail": "Renewal is within 45 days. Start reminder outreach and prepare a save or expansion motion.",
+      "merchantId": "m3",
+      "dueInDays": 35,
+      "isRead": false
+    }
+  ],
+  "deliverySettings": {
+    "email": {
+      "enabled": true,
+      "target": "ops@merchantsuccesshub.app"
+    },
+    "slack": {
+      "enabled": true,
+      "target": "#merchant-retention"
+    },
+    "inApp": {
+      "enabled": true,
+      "target": "Workspace Inbox"
+    }
+  },
+  "deliveryLogs": [
+    {
+      "id": "delivery-1776949320100-626",
+      "notificationId": "notification-alert-risk-m3",
+      "channel": "email",
+      "target": "ops@merchantsuccesshub.app",
+      "title": "Northstar Bikes is in churn danger",
+      "deliveredAt": "Just now",
+      "actor": "Waqiyuddin Azmi"
+    }
+  ]
+}
